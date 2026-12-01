@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://freeact.pages.dev/FreeAct.pdf"><b>Paper PDF</b></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2611.40406"><b>arXiv</b></a> &nbsp;·&nbsp;
   <a href="https://freeact.pages.dev/"><b>Project Page</b></a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/Mo-ZheHan/FreeAct"><b>Models</b></a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/datasets/Mo-ZheHan/FreeAct-Data"><b>Data</b></a>
